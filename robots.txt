@@ -1,3 +1,2 @@
 User-agent: *
-Disallow:
-Sitemap: https://test.femanuel.de/sitemap.xml
+Disallow: /
